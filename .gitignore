@@ -1,0 +1,37 @@
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# infra
+infra/data/
+infra/minio-data/
+infra/pgdata/
+
+# misc
+coverage/
+*.swp

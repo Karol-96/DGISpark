@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 250 250 247;
+  --foreground: 10 10 10;
+}
+
+html, body {
+  background: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-feature-settings: "ss01", "cv11";
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-5 py-2.5 font-medium transition-all;
+}
+.btn-primary {
+  @apply btn bg-ink text-paper hover:bg-ink-soft;
+}
+.btn-accent {
+  @apply btn bg-accent text-white hover:opacity-90;
+}
+.btn-ghost {
+  @apply btn bg-transparent text-ink hover:bg-black/5;
+}
+.card {
+  @apply rounded-2xl border border-black/8 bg-white/70 backdrop-blur p-6 shadow-sm;
+}
+.chip {
+  @apply inline-flex items-center rounded-full bg-black/5 px-3 py-1 text-sm;
+}
