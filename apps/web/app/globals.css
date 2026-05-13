@@ -26,7 +26,7 @@ html, body {
   @apply btn bg-transparent text-ink hover:bg-black/5;
 }
 .card {
-  @apply rounded-2xl border border-black/8 bg-white/70 backdrop-blur p-6 shadow-sm;
+  @apply rounded-2xl border border-black/10 bg-white/70 backdrop-blur p-6 shadow-sm;
 }
 .chip {
   @apply inline-flex items-center rounded-full bg-black/5 px-3 py-1 text-sm;

@@ -1,18 +1,7 @@
-import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
+import { NextResponse } from "next/server";
 
-const isPublic = createRouteMatcher([
-  "/",
-  "/pricing",
-  "/legal/(.*)",
-  "/sign-in(.*)",
-  "/sign-up(.*)",
-  "/api/webhooks/(.*)",
-]);
+export function middleware() {
+  return NextResponse.next();
+}
 
-export default clerkMiddleware((auth, req) => {
-  if (!isPublic(req)) auth().protect();
-});
-
-export const config = {
-  matcher: ["/((?!_next|.*\\..*).*)", "/(api|trpc)(.*)"],
-};
+export const config = { matcher: ["/((?!_next|.*\\..*).*)"] };

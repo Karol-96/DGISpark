@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     s3_public_url: str = "http://localhost:9000"
 
     ollama_base_url: str = "http://localhost:11434"
-    ollama_model: str = "gemma3:27b"
+    ollama_model: str = "gemma4:31b"
 
     clerk_jwt_issuer: str = ""
     clerk_secret_key: str = ""
