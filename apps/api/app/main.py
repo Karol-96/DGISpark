@@ -9,7 +9,7 @@ app = FastAPI(title="ContentFactory API", version="0.1.0")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[settings.app_url, "http://localhost:3000"],
+    allow_origin_regex=r"https?://(localhost(:\d+)?|[a-z0-9-]+\.trycloudflare\.com)",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
