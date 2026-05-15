@@ -35,3 +35,4 @@ infra/pgdata/
 # misc
 coverage/
 *.swp
+apps/api/celerybeat-schedule
