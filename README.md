@@ -1,4 +1,4 @@
-# DGISpark / ContentFactory
+# ContentFactory
 
 Vertically integrated content operations platform — Australian SMBs + creators ↔ Nepal-based editors + AU shooters. AI-assisted brand profiling, briefing, QA, scheduling, multi-platform publishing.
 

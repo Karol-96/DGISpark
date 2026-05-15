@@ -13,7 +13,7 @@ from .services.crypto import decrypt
 from .services import meta_publisher
 
 settings = get_settings()
-celery_app = Celery("dgispark", broker=settings.redis_url, backend=settings.redis_url)
+celery_app = Celery("contentfactory", broker=settings.redis_url, backend=settings.redis_url)
 celery_app.conf.timezone = "Australia/Sydney"
 
 celery_app.conf.beat_schedule = {

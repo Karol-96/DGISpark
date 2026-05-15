@@ -5,7 +5,7 @@ from .config import get_settings
 from .routers import onboarding, billing, meta_oauth, uploads, content, editor, admin, notifications, analytics
 
 settings = get_settings()
-app = FastAPI(title="DGISpark API", version="0.1.0")
+app = FastAPI(title="ContentFactory API", version="0.1.0")
 
 app.add_middleware(
     CORSMiddleware,
@@ -18,7 +18,7 @@ app.add_middleware(
 
 @app.get("/health")
 def health():
-    return {"ok": True, "service": "dgispark-api"}
+    return {"ok": True, "service": "contentfactory-api"}
 
 
 app.include_router(onboarding.router)

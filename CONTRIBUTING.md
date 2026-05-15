@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in DGISpark. This is an early-stage project; everything is in flux.
+Thanks for your interest in ContentFactory. This is an early-stage project; everything is in flux.
 
 ## Workflow
 
@@ -28,4 +28,4 @@ ollama serve && ollama pull gemma3:27b
 
 ## Reporting security issues
 
-Email security@dgispark.local instead of opening a public issue.
+Email security@contentfactory.local instead of opening a public issue.

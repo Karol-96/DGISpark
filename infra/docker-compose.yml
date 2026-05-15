@@ -4,9 +4,9 @@ services:
   postgres:
     image: postgres:16-alpine
     environment:
-      POSTGRES_USER: dgispark
-      POSTGRES_PASSWORD: dgispark
-      POSTGRES_DB: dgispark
+      POSTGRES_USER: contentfactory
+      POSTGRES_PASSWORD: contentfactory
+      POSTGRES_DB: contentfactory
     ports:
       - "5432:5432"
     volumes:
@@ -37,7 +37,7 @@ services:
       /bin/sh -c "
       sleep 3 &&
       mc alias set local http://minio:9000 minioadmin minioadmin &&
-      mc mb -p local/dgispark-media || true &&
-      mc anonymous set download local/dgispark-media &&
+      mc mb -p local/contentfactory-media || true &&
+      mc anonymous set download local/contentfactory-media &&
       exit 0
       "

@@ -8,9 +8,9 @@ export default function Privacy() {
       <h2 className="mt-8 font-display text-xl">How we use it</h2>
       <p>To deliver the service: scheduling, publishing, brand profiling. AI processing occurs on our infrastructure; we do not sell your data.</p>
       <h2 className="mt-8 font-display text-xl">Data deletion</h2>
-      <p>Request deletion at any time by emailing privacy@dgispark.com. We will delete or anonymise all personal data within 30 days, subject to legal retention requirements.</p>
+      <p>Request deletion at any time by emailing privacy@contentfactory.com. We will delete or anonymise all personal data within 30 days, subject to legal retention requirements.</p>
       <h2 className="mt-8 font-display text-xl">Contact</h2>
-      <p>privacy@dgispark.com</p>
+      <p>privacy@contentfactory.com</p>
     </main>
   );
 }

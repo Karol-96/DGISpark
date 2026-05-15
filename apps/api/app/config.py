@@ -8,12 +8,12 @@ class Settings(BaseSettings):
     app_url: str = "http://localhost:3000"
     api_url: str = "http://localhost:8000"
 
-    database_url: str = "postgresql+psycopg://dgispark:dgispark@localhost:5432/dgispark"
+    database_url: str = "postgresql+psycopg://contentfactory:contentfactory@localhost:5432/contentfactory"
     redis_url: str = "redis://localhost:6379/0"
 
     s3_endpoint: str = "http://localhost:9000"
     s3_region: str = "us-east-1"
-    s3_bucket: str = "dgispark-media"
+    s3_bucket: str = "contentfactory-media"
     s3_access_key: str = "minioadmin"
     s3_secret_key: str = "minioadmin"
     s3_public_url: str = "http://localhost:9000"
@@ -34,7 +34,7 @@ class Settings(BaseSettings):
     meta_redirect_uri: str = "http://localhost:3000/api/auth/meta/callback"
 
     resend_api_key: str = ""
-    resend_from: str = "DGISpark <hello@dgispark.local>"
+    resend_from: str = "ContentFactory <hello@contentfactory.local>"
 
     encryption_key: str = "dev-only-not-secure-32bytes-aaaa"
 

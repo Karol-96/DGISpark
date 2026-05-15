@@ -8,7 +8,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
   return (
     <div className="min-h-screen flex">
       <aside className="w-60 border-r border-black/10 bg-white/50 p-6">
-        <Link href="/dashboard" className="font-display text-xl">DGISpark</Link>
+        <Link href="/dashboard" className="font-display text-xl">ContentFactory</Link>
         <nav className="mt-10 space-y-1 text-sm">
           {[
             ["Home", "/dashboard"],

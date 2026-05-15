@@ -5,9 +5,9 @@ from app.models import User, Organization, Membership, Role, EditorProfile
 
 db = SessionLocal()
 
-admin = User(clerk_user_id="dev_admin", email="admin@dgispark.local", display_name="Admin")
-editor = User(clerk_user_id="dev_editor", email="editor@dgispark.local", display_name="Editor One")
-client = User(clerk_user_id="dev_client", email="client@dgispark.local", display_name="Client One")
+admin = User(clerk_user_id="dev_admin", email="admin@contentfactory.local", display_name="Admin")
+editor = User(clerk_user_id="dev_editor", email="editor@contentfactory.local", display_name="Editor One")
+client = User(clerk_user_id="dev_client", email="client@contentfactory.local", display_name="Client One")
 db.add_all([admin, editor, client]); db.commit()
 
 org = Organization(name="Demo Cafe", slug=f"demo-cafe-{uuid.uuid4().hex[:6]}", industry="cafe", city="Sydney", website_url="https://example.com")

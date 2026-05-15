@@ -10,7 +10,7 @@ export default function Landing() {
   return (
     <main className="mx-auto max-w-6xl px-6 py-16">
       <nav className="flex items-center justify-between mb-24">
-        <div className="text-xl font-display">DGISpark</div>
+        <div className="text-xl font-display">ContentFactory</div>
         <div className="flex gap-3">
           <Link href="/sign-in" className="btn-ghost">Sign in</Link>
           <Link href="/sign-up" className="btn-primary">Start free</Link>
@@ -67,7 +67,7 @@ export default function Landing() {
       </section>
 
       <footer className="mt-32 pt-8 border-t border-black/10 text-sm text-black/50 flex justify-between">
-        <div>© DGISpark</div>
+        <div>© ContentFactory</div>
         <div className="flex gap-6">
           <Link href="/legal/terms">Terms</Link>
           <Link href="/legal/privacy">Privacy</Link>

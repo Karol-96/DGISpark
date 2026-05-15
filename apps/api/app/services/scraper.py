@@ -11,7 +11,7 @@ async def fetch_website(url: str) -> dict:
     if not url.startswith("http"):
         url = "https://" + url
     try:
-        async with httpx.AsyncClient(timeout=20.0, follow_redirects=True, headers={"User-Agent": "DGISparkBot/1.0"}) as client:
+        async with httpx.AsyncClient(timeout=20.0, follow_redirects=True, headers={"User-Agent": "ContentFactoryBot/1.0"}) as client:
             resp = await client.get(url)
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "lxml")

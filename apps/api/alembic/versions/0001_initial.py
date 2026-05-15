@@ -28,8 +28,8 @@ def upgrade() -> None:
         """
         DO $$
         BEGIN
-          IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'dgispark_app') THEN
-            REVOKE UPDATE, DELETE ON agent_runs FROM dgispark_app;
+          IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'contentfactory_app') THEN
+            REVOKE UPDATE, DELETE ON agent_runs FROM contentfactory_app;
           END IF;
         END $$;
         """
